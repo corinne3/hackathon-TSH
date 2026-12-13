@@ -1,6 +1,25 @@
 # Hackathon TSH : la lettre dont l'enfant est le héros
 
-Défi G2M Solutions, hackathon Hypersphere « AI Agents for Good », 12 décembre 2026, The Social Hub Toulouse.
+🇫🇷 Français · [🇬🇧 English](README.en.md)
+
+## Le contexte
+
+**Hackathon Hypersphere · Samedi 12 décembre 2026**
+
+**AI Agents for Good** : une journée pour construire des agents IA utiles.
+
+The Social Hub Toulouse, 1 rue de Sébastopol, Toulouse.
+
+Ce projet répond au défi proposé par G2M Solutions. Il a été construit en une journée par une équipe de 4 développeurs IA :
+
+- Sacha Martin
+- Cédric Govaerts
+- Antoine Riollet
+- Corinne Bergès
+
+Ce dépôt est une copie, avec toutes ses branches, du dépôt de l'équipe pendant le hackathon : [SachaUno/hackaton-TSH](https://github.com/SachaUno/hackaton-TSH).
+
+## Le projet
 
 Un workflow d'agents IA qui génère le chapitre suivant d'un feuilleton illustré, texte et illustrations, à partir du choix de l'enfant. Le résultat est une lettre A4 prête à imprimer.
 
